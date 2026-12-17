@@ -2,17 +2,17 @@
 
 <h1 align="center">HE Cam — Manual de uso</h1>
 
-<p align="center">Tu celular como cámara del computador, sin marcas de agua · Windows · versión 0.1</p>
+<p align="center">Tu celular como cámara del computador, sin marcas de agua · Windows · versión 0.2</p>
 
 ---
 
-<p align="center"><a href="https://github.com/hectorescamillamath/hecam/raw/main/descargas/HE-Cam-0.1.zip"><b>⬇ Descargar HE Cam 0.1 para Windows (.zip)</b></a></p>
+<p align="center"><a href="https://github.com/hectorescamillamath/hecam/raw/main/descargas/HE-Cam-0.2.zip"><b>⬇ Descargar HE Cam 0.2 para Windows (.zip)</b></a></p>
 
 <p align="center">Gratis · Windows 10 u 11 · requiere Python 3.10 o superior · ver <a href="#1-instalación">instalación</a></p>
 
 ---
 
-HE Cam convierte **cualquier celular** en la cámara de tu computador. En el celular **no se instala nada**: escaneas un **código QR** y la cámara empieza a transmitir desde el navegador. Puedes **grabar en MP4**, **tomar fotos** o **usarla como cámara web** en Zoom, Meet, Teams o HE Character. El video viaja directo por tu red: no pasa por internet, no tiene anuncios ni marca de agua.
+HE Cam convierte **cualquier celular** en la cámara de tu computador. En el celular **no se instala nada**: escaneas un **código QR** (o conectas el cable USB) y la cámara empieza a transmitir desde el navegador. Puedes **grabar en MP4**, **tomar fotos** o **usarla como cámara web** en Zoom, Meet, Teams o HE Character. El video viaja directo por tu red: no pasa por internet, no tiene anuncios ni marca de agua.
 
 ![Interfaz de HE Cam](imagenes/interfaz.png)
 
@@ -41,11 +41,11 @@ HE Cam convierte **cualquier celular** en la cámara de tu computador. En el cel
 - **OBS Studio** (gratis, <https://obsproject.com/>), solo si quieres usarlo como cámara web. Para ver, grabar y tomar fotos no hace falta.
 
 **Pasos**
-1. **Descarga** el archivo [HE-Cam-0.1.zip](https://github.com/hectorescamillamath/hecam/raw/main/descargas/HE-Cam-0.1.zip).
+1. **Descarga** el archivo [HE-Cam-0.2.zip](https://github.com/hectorescamillamath/hecam/raw/main/descargas/HE-Cam-0.2.zip).
 2. **Desbloquéalo** antes de descomprimirlo: clic derecho sobre el archivo → *Propiedades* → marca **«Desbloquear»** → *Aceptar*.
 3. **Descomprímelo** en una carpeta fija (no lo dejes dentro del .zip). Queda la carpeta **`HECam`**.
 4. Entra en esa carpeta y haz doble clic en **`instalar.bat`**. Instala lo necesario y crea el acceso directo **HE Cam** en el escritorio y en el menú Inicio.
-5. Abre el programa. La primera vez, **el firewall de Windows pregunta**: marca **Redes privadas** y pulsa **Permitir acceso**. Si lo cancelaste, usa *Conexión → Permitir HE Cam en el firewall de Windows…*
+5. Abre el programa. La primera vez, **el firewall de Windows pregunta**: marca **Redes privadas** y pulsa **Permitir acceso**. Si lo cancelaste, o si tu red figura como pública, usa *Conexión → Permitir HE Cam en el firewall de Windows…*
 
 **Actualizar a una versión nueva:** descomprime el .zip nuevo **encima** de la carpeta anterior y vuelve a ejecutar `instalar.bat`. Tus ajustes no se pierden.
 
@@ -110,12 +110,30 @@ La cámara virtual **no lleva sonido**: en la videollamada usa el micrófono del
 
 ## 7. Conectar por cable o sin Wi-Fi
 
-En redes de **colegio o universidad** los equipos muchas veces no pueden verse entre sí. Opciones:
+### Cable USB directo (Android)
 
-- **Cable USB:** conecta el celular y activa **Compartir internet por USB** (o *Anclaje USB*). En HE Cam elige la red nueva en la lista **Red** y escanea el QR.
+La mejor opción si el celular está al lado del computador: **no usa Wi-Fi, ni datos, ni internet**, funciona en modo avión, no muestra la advertencia del navegador y carga el celular.
+
+**Preparación (una sola vez)**
+1. En HE Cam pulsa **🔌 Conectar por cable USB**. Si falta **ADB**, la herramienta gratuita de Google, pulsa **Instalar ADB…** (necesita internet solo en ese momento).
+2. En el celular abre *Ajustes → Acerca del teléfono* y toca 7 veces **Número de compilación**.
+3. Entra a *Ajustes → Sistema → Opciones de desarrollador* y activa **Depuración por USB**. El nombre de los menús cambia según la marca.
+
+**Cada vez**
+1. Conecta el cable y **desbloquea** el celular. La primera vez acepta **«¿Permitir depuración por USB?»**.
+2. Pulsa **🔌 Conectar por cable USB** (Ctrl+U). La página se abre sola en el celular.
+3. Toca **📷 Empezar**.
+
+> La depuración por USB da mucho control sobre el celular. Autoriza solo tu propio computador y desactívala cuando no la uses. Algunas aplicaciones bancarias no abren mientras está activa.
+
+### iPhone, o redes de colegio y universidad
+
+En esas redes los equipos muchas veces no pueden verse entre sí, y el iPhone no admite el cable directo. Opciones:
+
+- **Compartir internet por cable:** conecta el celular, activa **Compartir internet**, elige la red nueva en la lista **Red** y escanea el QR. Es posible que debas usar *Conexión → Permitir HE Cam en el firewall de Windows…*
 - **Zona Wi-Fi:** crea una zona Wi-Fi en el celular y conecta el computador a ella.
 
-En ambos casos el video no gasta datos, pero **el computador sí puede usar los datos del celular** para navegar mientras esté conectado así.
+En ambos casos el video no gasta datos, pero **el computador sí puede usar los datos del celular** para navegar.
 
 ## 8. Atajos de teclado
 
@@ -124,6 +142,7 @@ En ambos casos el video no gasta datos, pero **el computador sí puede usar los 
 | Ctrl+R | Grabar / terminar |
 | Ctrl+P | Pausar / continuar |
 | Ctrl+F | Tomar foto |
+| Ctrl+U | Conectar por cable USB |
 | Ctrl+K | Mostrar u ocultar el QR |
 | Ctrl+O | Abrir la carpeta |
 | F5 | Actualizar la lista |
@@ -136,6 +155,7 @@ Funcionan con la ventana de HE Cam activa.
 - **La página no abre en el celular:** revisa que ambos estén en la misma red, apaga los datos móviles un momento, prueba otra opción en la lista **Red** y usa *Conexión → Permitir HE Cam en el firewall de Windows…*
 - **«El código ya no es válido»:** escanea el QR de nuevo.
 - **No aparece el permiso de cámara:** toca el candado junto a la dirección y permite la cámara. Si abriste el enlace dentro de WhatsApp u otra app, ábrelo en Chrome o Safari.
+- **«No se encontró un celular Android por USB»:** usa un cable que transmita datos, desbloquea el celular y revisa la *Depuración por USB*.
 - **La imagen se traba:** baja la resolución o la calidad, acércate al router o usa el cable.
 - **La imagen sale de lado:** usa *Giro*.
 - **La voz y la imagen no coinciden:** termina la grabación y empieza otra; si persiste, baja la resolución.
@@ -145,7 +165,7 @@ Funcionan con la ventana de HE Cam activa.
 
 ## 10. Privacidad y seguridad
 
-- El video va **directo del celular a tu computador**, cifrado. No se envía a ningún servidor.
+- El video va **directo del celular a tu computador**: cifrado por Wi-Fi, o por el cable USB. No se envía a ningún servidor.
 - Solo puede transmitir quien tenga tu **QR o código**. Para invalidar los anteriores usa *Conexión → Generar un código nuevo*.
 - No publiques capturas de la pantalla donde se vea tu QR.
 - La carpeta `datos` guarda la llave de tu conexión: no la compartas si copias el programa a otra persona.
@@ -154,6 +174,7 @@ Funcionan con la ventana de HE Cam activa.
 
 | Versión | Fecha | Cambios |
 |---|---|---|
+| 0.2 | 17/12/2026 | Conexión directa por cable USB en Android, sin Wi-Fi ni internet. |
 | 0.1 | 17/12/2026 | Primera versión: conexión por QR sin instalar nada en el celular; de 360p a 4K y de 15 a 60 cuadros/s; cámara trasera, frontal y adicionales; zoom y linterna; giro, espejo, brillo y contraste; grabación MP4 con voz y pausa; fotos; cámara virtual con OBS; reconexión automática. |
 
 ---
